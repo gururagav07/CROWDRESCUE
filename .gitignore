@@ -1,0 +1,39 @@
+# Environment & Secrets
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Databases & Runtime Artifacts
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backend/snapshots/*.jpg
+backend/snapshots/*.png
+
+# AI Model Weights (auto-downloaded by Ultralytics)
+*.pt
+*.onnx
+*.engine
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
